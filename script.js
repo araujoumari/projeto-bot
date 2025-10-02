@@ -29,4 +29,3 @@ if (nextBtn && prevBtn) {
   prevBtn.addEventListener('click', prevCard);
 }
 
-// Removida a navegação automática dos cards de serviços, pois agora todos aparecem lado a lado
